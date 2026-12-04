@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIC Agent in Golaghat – Ankur Bora | Authorized Life Insurance Advisor in Assam</title>
+    <meta name="description" content="Ankur Bora is an Authorized LIC Agent in Golaghat Assam, providing LIC policies, term plans, child plans, pension plans and claim assistance. Call for free guidance.">
+
+    <link rel="canonical" href="https://ankurbora.pages.dev/">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        licBlue: '#004A8F',     /* Deep LIC Blue */
+                        licDark: '#002855',     /* Navy */
+                        licGold: '#FFB81C',     /* Vibrant Gold */
+                        licGoldHover: '#E09F10',
+                        licLight: '#F0F7FF',
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.08)',
+                        'glow': '0 0 20px rgba(255, 184, 28, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles for Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Whatsapp Pulse Animation */
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-green 2s infinite;
+        }
+
+        /* Smooth Anchor Positioning */
+        section {
+            scroll-margin-top: 5rem; /* Ensures sticky nav doesn't cover headings */
+        }
+
+        /* Upgraded Slider Progress Pill Animation */
+        @keyframes slideProgress {
+            from { width: 0%; }
+            to { width: 100%; }
+        }
+        .slider-dot {
+            position: relative;
+            width: 8px;
+            height: 6px;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.35);
+            overflow: hidden;
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.3s ease;
+        }
+        @media (min-width: 640px) {
+            .slider-dot {
+                width: 10px;
+            }
+        }
+        .slider-dot:hover {
+            background: rgba(255, 255, 255, 0.65);
+        }
+        .slider-dot.active-dot {
+            width: 28px;
+            background: rgba(255, 255, 255, 0.25);
+        }
+        @media (min-width: 640px) {
+            .slider-dot.active-dot {
+                width: 34px;
+            }
+        }
+        .slider-dot .dot-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 0%;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #FFB81C, #FFE082);
+            box-shadow: 0 0 8px rgba(255, 184, 28, 0.8);
+        }
+        .slider-dot.active-dot .dot-fill {
+            animation: slideProgress 3.5s linear forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-lg shadow-sm border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2.5 group min-w-0">
+                    <div class="w-10 h-10 shrink-0 bg-gradient-to-br from-licBlue to-licDark rounded-lg flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div class="truncate">
+                        <h1 class="text-lg sm:text-xl font-bold text-licDark leading-tight">Ankur Bora</h1>
+                        <p class="text-[9px] sm:text-[10px] text-gray-500 font-bold tracking-wider sm:tracking-widest uppercase truncate">LIC of India Authorized Agent in Golaghat Assam</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-licBlue font-medium text-sm uppercase tracking-wide transition relative group">
+                        Home
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-licGold transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#plans" class="text-gray-600 hover:text-licBlue font-medium text-sm uppercase tracking-wide transition relative group">
+                        Plans
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-licGold transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#services" class="text-gray-600 hover:text-licBlue font-medium text-sm uppercase tracking-wide transition relative group">
+                        Services
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-licGold transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#achievements" class="text-gray-600 hover:text-licBlue font-medium text-sm uppercase tracking-wide transition relative group">
+                        Achievements
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-licGold transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#about" class="text-gray-600 hover:text-licBlue font-medium text-sm uppercase tracking-wide transition relative group">
+                        About Me
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-licGold transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="bg-licBlue hover:bg-licDark text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg hover:shadow-xl hover:-translate-y-0.5 flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i> Contact
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center shrink-0">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-licBlue focus:outline-none p-2" aria-label="Toggle Menu">
+                        <i data-lucide="menu" class="w-7 h-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full shadow-2xl">
+            <div class="px-4 pt-2 pb-6 space-y-1.5">
+                <a href="#home" class="block px-4 py-3 text-gray-700 hover:bg-licLight hover:text-licBlue rounded-lg font-medium border-l-4 border-transparent hover:border-licBlue transition">Home</a>
+                <a href="#plans" class="block px-4 py-3 text-gray-700 hover:bg-licLight hover:text-licBlue rounded-lg font-medium border-l-4 border-transparent hover:border-licBlue transition">Plans</a>
+                <a href="#services" class="block px-4 py-3 text-gray-700 hover:bg-licLight hover:text-licBlue rounded-lg font-medium border-l-4 border-transparent hover:border-licBlue transition">Services</a>
+                <a href="#achievements" class="block px-4 py-3 text-gray-700 hover:bg-licLight hover:text-licBlue rounded-lg font-medium border-l-4 border-transparent hover:border-licBlue transition">Achievements</a>
+                <a href="#about" class="block px-4 py-3 text-gray-700 hover:bg-licLight hover:text-licBlue rounded-lg font-medium border-l-4 border-transparent hover:border-licBlue transition">About Me</a>
+                <a href="#contact" class="block w-full text-center mt-4 bg-licBlue text-white px-4 py-3 rounded-lg font-bold shadow-md active:bg-licDark">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-blue-50 to-white">
+        <!-- Abstract Background -->
+        <div class="absolute top-0 right-0 -z-10 w-2/3 h-full bg-licLight rounded-l-[200px] opacity-70 hidden lg:block"></div>
+        <div class="absolute bottom-0 left-0 -z-10 w-96 h-96 bg-yellow-100/50 rounded-full blur-3xl opacity-50"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-16">
+                <!-- Text Content -->
+                <div class="lg:w-1/2 reveal active text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white text-licBlue px-3.5 py-2 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-6 sm:mb-8 border border-blue-100 shadow-sm mx-auto lg:mx-0">
+                        <i data-lucide="award" class="w-4 h-4 text-licGold shrink-0"></i> ANKUR BORA - A LIFETIME OF TRUST & COMMITMENT 🤝💼
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-5 sm:mb-6">
+                        Protecting Your <span class="text-licBlue relative">Dreams<svg class="absolute w-full h-3 -bottom-1 left-0 text-licGold opacity-40" viewBox="0 0 200 9" fill="currentColor"><path d="M2.00025 6.99996C34.5003 3.49996 126.5 -2.50004 198 2.49996"/></svg></span>,<br> Securing Your Future.
+                    </h1>
+                    <p class="text-base sm:text-lg text-gray-600 mb-8 sm:mb-10 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        YOUR PARTNER IN BUILDING SECURITY, STABILITY, AND SUSTAINABLE WEALTH—TRANSFORMING UNCERTAINTY INTO A SECURE AND CONFIDENTLY PLANNED FUTURE.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3.5 sm:gap-4 justify-center lg:justify-start">
+                        <a href="https://wa.me/919476672484?text=I%20would%20like%20to%20explore%20the%20best%20LIC%20Plans." class="bg-licGold hover:bg-licGoldHover text-gray-900 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full font-bold transition shadow-lg hover:shadow-glow hover:-translate-y-1 flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            Free WhatsApp Consultation
+                        </a>
+                        <a href="#plans" class="bg-white border-2 border-licBlue text-licBlue hover:bg-licBlue hover:text-white px-7 sm:px-8 py-3.5 sm:py-4 rounded-full font-bold transition flex items-center justify-center gap-2 shadow-sm text-sm sm:text-base">
+                            View Plans <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Auto-Sliding 5-Photo Carousel (Right to Left, Zero-Overlap Responsive) -->
+                <div class="lg:w-1/2 reveal relative w-full">
+                    <div class="relative rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden shadow-2xl border-4 sm:border-8 border-white mx-auto max-w-md lg:max-w-full bg-gray-200 aspect-[4/4] sm:aspect-[4/4]">
+                        <!-- Slider Track -->
+                        <div id="hero-slider-track" class="flex h-full transition-transform duration-700 ease-in-out">
+                            <img src="A1.jpeg" alt="Ankur Bora - LIC Agent Photo 1" class="w-full h-full object-cover shrink-0">
+                            <img src="A2.jpeg" alt="Ankur Bora - LIC Agent Photo 2" class="w-full h-full object-cover shrink-0">
+                            <img src="A3.jpeg" alt="Ankur Bora - LIC Agent Photo 3" class="w-full h-full object-cover shrink-0">
+                            <img src="A4.jpeg" alt="Ankur Bora - LIC Agent Photo 4" class="w-full h-full object-cover shrink-0">
+                            <img src="A5.png" alt="Ankur Bora - LIC Agent Photo 5" class="w-full h-full object-cover shrink-0">
+                        </div>
+
+                        <!-- Subtle Bottom Gradient for Indicator Readability -->
+                        <div class="absolute inset-x-0 bottom-0 h-20 sm:h-24 bg-gradient-to-t from-black/55 to-transparent pointer-events-none"></div>
+
+                        <!-- Upgraded Glassmorphic Progress Indicator + Counter (Centered on Mobile, Bottom-Left on Desktop) -->
+                        <div class="absolute bottom-3 left-1/2 -translate-x-1/2 sm:translate-x-0 sm:bottom-5 sm:left-5 z-10 flex items-center gap-2.5 sm:gap-3 bg-licDark/70 backdrop-blur-md border border-white/20 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-full shadow-lg whitespace-nowrap">
+                            <span id="hero-slide-counter" class="text-[10px] sm:text-[11px] font-bold text-licGold tracking-wider font-mono">01/05</span>
+                            <div id="hero-slider-dots" class="flex items-center gap-1.5">
+                                <button class="slider-dot active-dot" data-slide="0" aria-label="Slide 1"><span class="dot-fill"></span></button>
+                                <button class="slider-dot" data-slide="1" aria-label="Slide 2"><span class="dot-fill"></span></button>
+                                <button class="slider-dot" data-slide="2" aria-label="Slide 3"><span class="dot-fill"></span></button>
+                                <button class="slider-dot" data-slide="3" aria-label="Slide 4"><span class="dot-fill"></span></button>
+                                <button class="slider-dot" data-slide="4" aria-label="Slide 5"><span class="dot-fill"></span></button>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Badge (Top-Right on Mobile to Prevent Overlap, Bottom-Right on Desktop) -->
+                        <div class="absolute top-3 right-3 sm:top-auto sm:bottom-5 sm:right-5 bg-white/95 backdrop-blur px-3 py-2 sm:px-4 sm:py-3 rounded-xl sm:rounded-2xl shadow-xl border border-gray-100 z-10">
+                            <div class="flex items-center gap-2 sm:gap-2.5">
+                                <div class="bg-green-100 p-1.5 sm:p-2 rounded-full text-green-600">
+                                    <i data-lucide="trending-up" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs sm:text-sm font-bold text-gray-800 leading-tight">Claim Settlement</p>
+                                    <p class="text-[10px] sm:text-xs text-green-600 font-bold">98.5% Success Rate</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 reveal">
+                <span class="text-licBlue font-bold tracking-widest uppercase text-xs mb-2 block">Our Products</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">LIC Plans for Every Need</h2>
+                <div class="h-1 w-20 bg-licGold mx-auto rounded-full"></div>
+                <p class="text-gray-600 mt-4">Browse our most popular and specialized plans below.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- MOST POPULAR PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        Most Popular Plan
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Most Popular Plans</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Jeevan Labh (736)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">New Endowment (714)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Money Back (25 Year - 721)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20most%20Popular%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- CHILD PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        CHILD PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Top Rated Child Plans</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Amritbaal (774)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Jeevan Tarun (734)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Child Money Back (732)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20top%20rated%20Child%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- MONEY BACK PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        MONEY BACK PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Top Rated Money Back</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Bima Ratna (764)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Money Back (20 Year - 720)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Money Back (25 Year - 721)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20top%20rated%20Money%20Back%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- ENDOWMENT PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        ENDOWMENT PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Top Rated Endowment</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Jeevan Labh (736)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">New Endowment (714)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Money Back (25 Year - 721)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20top%20rated%20Endowment%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- WHOLE LIFE PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        WHOLE LIFE PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Top Rated Whole Life</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Jeevan Utsav (771)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Jeevan Umang (745)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Whole Life Coverage</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20top%20rated%20Whole%20Life%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- PENSION PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        PENSION PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Top Rated Pension</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Saral Pension (862)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Smart Pension (879)</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">New Jeevan Shanti (758)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20top%20rated%20Pension%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- SINGLE PREMIUM PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        SINGLE PREMIUM PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Single Premium Endowment Plan</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">One-Time Payment, Life Long Security</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Maturity Benefit</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Tax Benefit</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20Single%20Premium%20Endowment%20Plans." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- SINGLE PREMIUM PLANS -->
+                <div class="relative group p-6 bg-blue-50/50 rounded-2xl border-2 border-licGold shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-licGold text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider text-gray-900 shadow-md whitespace-nowrap">
+                        SINGLE PREMIUM PLAN
+                    </div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-licGold text-gray-900 rounded-lg flex items-center justify-center shrink-0">
+                            <i data-lucide="star" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Nav Jeevan Shree Single Premium Plan</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">One-Time Payment, Life Long Security</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Guaranteed Addition on Maturity</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-licBlue shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700 font-medium">Tax Benefit</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/919476672484?text=Kindly%20tell%20me%20about%20LIC's%20Nav%20Jeevan%20Shree%20Single%20Premium%20Plan." class="block text-center bg-licBlue hover:bg-licDark text-white py-3 rounded-lg font-bold transition">Get Quote</a>
+                </div>
+
+                <!-- Personalized Plan CTA -->
+                <div class="group p-6 bg-gradient-to-br from-licDark to-licBlue rounded-2xl text-white shadow-xl hover:scale-105 transition-all duration-300 reveal delay-400 flex flex-col justify-center text-center">
+                    <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 backdrop-blur-sm">
+                        <i data-lucide="message-square" class="w-8 h-8 text-licGold"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Need a Personalised Plan?</h3>
+                    <p class="text-blue-100 text-sm mb-6">Not sure which plan fits your budget? Chat with me for a custom recommendation.</p>
+                    <a href="https://wa.me/919476672484?text=I%20need%20a%20LIC's%20Personalised%20Plan." class="bg-licGold hover:bg-white hover:text-licBlue text-gray-900 py-3 px-4 rounded-lg font-bold transition flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i> WhatsApp Me Immediately
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row gap-12 lg:gap-16 items-center">
+                <div class="md:w-1/2 reveal">
+                    <span class="text-licBlue font-bold tracking-widest uppercase text-xs mb-2 block">Agent Services</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Comprehensive Policy Support</h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        I believe in lifelong relationships. From buying the policy to final settlement,
+                        I handle all the administrative work so you can enjoy peace of mind.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex gap-4">
+                            <div class="shrink-0 w-10 h-10 rounded-full bg-licGold/20 text-licGoldHover flex items-center justify-center">
+                                <i data-lucide="home" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Doorstep Service</h4>
+                                <p class="text-sm text-gray-500">New Policy Issuance, Premium collection & More.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="shrink-0 w-10 h-10 rounded-full bg-licGold/20 text-licGoldHover flex items-center justify-center">
+                                <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Claims Assistance</h4>
+                                <p class="text-sm text-gray-500">Fast tracking of Maturity & Death claims.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="shrink-0 w-10 h-10 rounded-full bg-licGold/20 text-licGoldHover flex items-center justify-center">
+                                <i data-lucide="user-cog" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Policy Servicing</h4>
+                                <p class="text-sm text-gray-500">Address change, Nomination updates, Loan processing.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="shrink-0 w-10 h-10 rounded-full bg-licGold/20 text-licGoldHover flex items-center justify-center">
+                                <i data-lucide="pie-chart" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Portfolio Review</h4>
+                                <p class="text-sm text-gray-500">Free audit of existing policies for gaps.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 reveal relative w-full">
+                    <div class="absolute inset-0 bg-licBlue/5 rounded-3xl transform rotate-3"></div>
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Consultation" class="relative w-full rounded-3xl shadow-xl border-4 border-white transform -rotate-2 hover:rotate-0 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Achievements Album (First 3 Cards Fit Cleanly in Viewport, Next Row on Scroll) -->
+    <section id="achievements" class="pt-10 pb-20 lg:pt-12 lg:pb-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-8 lg:mb-10 reveal">
+                <span class="text-licBlue font-bold tracking-widest uppercase text-xs mb-1 block">Milestones & Recognition</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">My Achievements</h2>
+                <div class="h-1 w-20 bg-licGold mx-auto rounded-full"></div>
+                <p class="text-gray-600 text-sm md:text-base mt-2">A glimpse of my all-time awards, honors, and milestones in serving families across Assam.</p>
+            </div>
+
+            <!-- Achievement Photo Album Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-x-8 lg:gap-y-24">
+                
+                <!-- Album Item 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A1.jpeg" alt="LIC ANANDA Excellence Recognition" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="trophy" class="w-3.5 h-3.5 text-licGold"></i> Milestone
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">ANANDA #1 Rank Recognition</h3>
+                    </div>
+                </div>
+
+                <!-- Album Item 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A2.jpeg" alt="Top Performer Award" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="award" class="w-3.5 h-3.5 text-licGold"></i> Excellence
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">Top Performer Award</h3>
+                    </div>
+                </div>
+
+                <!-- Album Item 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A3.jpeg" alt="LIC Golaghat Branch Honor" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="medal" class="w-3.5 h-3.5 text-licGold"></i> Recognition
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">LIC Golaghat Branch Honor</h3>
+                    </div>
+                </div>
+
+                <!-- Album Item 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A4.jpeg" alt="IRDAI Certification" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-licGold"></i> Certified
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">IRDAI Certification</h3>
+                    </div>
+                </div>
+
+                <!-- Album Item 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A5.png" alt="Policy Milestone Celebration" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="star" class="w-3.5 h-3.5 text-licGold"></i> Celebration
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">Policy Milestone Celebration</h3>
+                    </div>
+                </div>
+
+                <!-- Album Item 6 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 reveal">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-100">
+                        <img src="A5.png" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5 bg-white">
+                        <span class="inline-flex items-center gap-1 text-licBlue text-xs font-bold uppercase tracking-wider mb-1">
+                            <i data-lucide="heart-handshake" class="w-3.5 h-3.5 text-licGold"></i> Community
+                        </span>
+                        <h3 class="text-gray-900 font-bold text-base md:text-lg leading-snug">Client Trust & Appreciation</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 sm:py-20 bg-licDark text-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10 reveal">
+            <div class="w-24 h-24 mx-auto bg-gray-200 rounded-full overflow-hidden border-4 border-licGold mb-6 shadow-lg">
+                <img src="My Photo.jpeg" alt="Ankur Bora" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-3xl font-bold mb-2">Mr. Ankur Bora</h2>
+            <p class="text-licGold font-medium mb-8 uppercase tracking-widest text-sm">Insurance Advisor | LIC of India</p>
+            
+            <p class="text-base sm:text-lg text-blue-100 leading-relaxed mb-8">
+                "My mission is simple: To ensure that every family enjoys financial security through proper planning.
+                Serving clients across Assam, I help them build tax-free wealth and protect their legacy.
+                As an <strong>Authorized LIC Agent,</strong> I am dedicated to honesty, transparency,
+                and providing a personalized experience to each client."
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center border-t border-blue-800 pt-8">
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">IRDAI</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-wide">CERTIFIED</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">100%</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-wide">TRANSPARENCY</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">SMART</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-wide">PLANNING</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">24/7</div>
+                    <div class="text-xs text-gray-400 uppercase tracking-wide">Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-3xl font-bold text-gray-900">Client Reviews</h2>
+                <p class="text-gray-500">What families say about my service</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Review 1 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"Ankur helped me choose the best plan for my Child. The process was simple and very smooth."</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Santo Borah, Teacher</p>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition delay-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"Excellent service! He comes home & helped me choose the best plan for my Child.. Very trustworthy agent."</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Munmi Bora, House Wife</p>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition delay-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">"Ankur Bora Helped me to choose the best plan for me. Such a trustworthy agent."</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Prakash Borah, Businessman</p>
+                </div>
+                <!-- Review 4 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition delay-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">“Helpful and trustworthy LIC agent. Highly satisfied.”</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Simanta Borah, Businessman</p>
+                </div>
+                <!-- Review 5 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition delay-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">“Ankur Bora explained the plans clearly and helped me choose the right LIC policy. Very satisfied.”</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Junmoni Thengal, House Wife</p>
+                </div>
+                <!-- Review 6 -->
+                <div class="bg-gray-50 p-6 rounded-2xl reveal hover:bg-blue-50 transition delay-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-licGold mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-4">“Ankur Bora is a very helpful and knowledgeable LIC agent. He guided me patiently and helped me choose the best plan for my child’s future. The process was smooth and transparent. Highly recommended.”</p>
+                    </div>
+                    <p class="font-bold text-gray-900">- Runjun Bora, House Wife</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 reveal">
+                <span class="text-licBlue font-bold tracking-widest uppercase text-xs mb-2 block">Get In Touch</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Ready to Secure Your Future?</h2>
+                <p class="text-gray-600">Contact me for a free financial consultation or premium quote.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Phone Card -->
+                <a href="tel:+919476672484" class="flex flex-col items-center bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 group reveal">
+                    <div class="w-16 h-16 bg-blue-100 text-licBlue rounded-full flex items-center justify-center mb-4 group-hover:bg-licBlue group-hover:text-white transition">
+                        <i data-lucide="phone" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">Call Me</h3>
+                    <p class="text-gray-500 text-sm mb-2">Mon-Sat, 9am - 8pm</p>
+                    <p class="text-licBlue font-bold">+91 94766 72484</p>
+                </a>
+
+                <!-- WhatsApp Card -->
+                <a href="https://wa.me/919476672484?text=I%20would%20like%20to%20explore%20the%20best%20LIC%20Plans." class="flex flex-col items-center bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 group reveal delay-100">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-4 group-hover:bg-green-500 group-hover:text-white transition">
+                        <i data-lucide="message-circle" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">WhatsApp</h3>
+                    <p class="text-gray-500 text-sm mb-2">Instant Quotes</p>
+                    <p class="text-green-600 font-bold">Chat Now</p>
+                </a>
+
+                <!-- Email Card -->
+                <a href="mailto:ankurbora.contact@gmail.com" class="flex flex-col items-center bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 group reveal delay-200">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-600 rounded-full flex items-center justify-center mb-4 group-hover:bg-orange-500 group-hover:text-white transition">
+                        <i data-lucide="mail" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">Email</h3>
+                    <p class="text-gray-500 text-sm mb-2">Send Documents</p>
+                    <p class="text-orange-600 font-bold text-sm break-all text-center">ankurbora.business@gmail.com</p>
+                </a>
+
+                <!-- Location Card -->
+                <div class="flex flex-col items-center bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 group reveal delay-300">
+                    <div class="w-16 h-16 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mb-4 group-hover:bg-gray-800 group-hover:text-white transition">
+                        <i data-lucide="map-pin" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">Address</h3>
+                    <p class="text-gray-500 text-sm mb-2 text-center">4 No Gomariguri,<br>Gomariguri, Merapani,<br>Golaghat, Assam, 785705</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <h4 class="text-white text-lg font-bold">Ankur Bora</h4>
+                    <p class="text-sm">LIC Agent Code: LIC09350494 | IRDAI Certified</p>
+                </div>
+                <div class="text-center md:text-right text-xs">
+                    <p>&copy; 2025 Ankur Bora. All rights reserved.</p>
+                    <p class="mt-1">Insurance is the subject matter of solicitation.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919476672484?text=I%20would%20like%20to%20explore%20the%20best%20LIC%20Plans." class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 bg-[#25D366] text-white p-3.5 md:p-4 rounded-full shadow-2xl hover:scale-110 transition duration-300 flex items-center justify-center gap-2 group whatsapp-pulse" aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6 md:w-8 md:h-8"></i>
+        <span class="hidden md:block max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-500 ease-in-out font-bold">Chat with me</span>
+    </a>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Sticky Navbar Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // Hero 5-Photo Auto-Slider (Right to Left) with Upgraded Progress Bar & Counter
+        const sliderTrack = document.getElementById('hero-slider-track');
+        const sliderDots = document.querySelectorAll('#hero-slider-dots button');
+        const slideCounter = document.getElementById('hero-slide-counter');
+        const totalSlides = 5;
+        let currentSlide = 0;
+
+        function goToSlide(index) {
+            currentSlide = index % totalSlides;
+            sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+            slideCounter.textContent = `0${currentSlide + 1}/0${totalSlides}`;
+            
+            sliderDots.forEach((dot, i) => {
+                dot.classList.remove('active-dot');
+                const fill = dot.querySelector('.dot-fill');
+                fill.style.animation = 'none';
+                fill.offsetHeight; // trigger reflow
+                fill.style.animation = '';
+                
+                if (i === currentSlide) {
+                    dot.classList.add('active-dot');
+                }
+            });
+        }
+
+        // Auto slide every 3.5 seconds
+        let slideInterval = setInterval(() => {
+            goToSlide(currentSlide + 1);
+        }, 3500);
+
+        // Allow clicking dots to jump to a specific photo
+        sliderDots.forEach((dot) => {
+            dot.addEventListener('click', () => {
+                clearInterval(slideInterval);
+                goToSlide(parseInt(dot.getAttribute('data-slide')));
+                slideInterval = setInterval(() => {
+                    goToSlide(currentSlide + 1);
+                }, 3500);
+            });
+        });
+
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
